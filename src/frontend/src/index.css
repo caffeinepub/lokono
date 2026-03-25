@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Deep navy teal: #06212B */
+    --background: 0.18 0.045 220;
+    /* Off-white: #F2EFE7 */
+    --foreground: 0.96 0.008 85;
+    /* Dark slate card: #0A2630 */
+    --card: 0.17 0.042 218;
+    --card-foreground: 0.96 0.008 85;
+    --popover: 0.15 0.04 218;
+    --popover-foreground: 0.96 0.008 85;
+    /* Antique gold: #D2B15D */
+    --primary: 0.76 0.11 72;
+    --primary-foreground: 0.12 0.038 220;
+    /* Subtle secondary */
+    --secondary: 0.25 0.04 215;
+    --secondary-foreground: 0.96 0.008 85;
+    --muted: 0.22 0.038 218;
+    /* Light gray: #C9D1D6 */
+    --muted-foreground: 0.84 0.012 220;
+    /* Gold accent */
+    --accent: 0.76 0.11 72;
+    --accent-foreground: 0.12 0.038 220;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Border: #254650 */
+    --border: 0.3 0.04 215;
+    --input: 0.3 0.04 215;
+    --ring: 0.76 0.11 72;
+    --chart-1: 0.76 0.11 72;
+    --chart-2: 0.6 0.12 185;
+    --chart-3: 0.4 0.07 227;
+    --chart-4: 0.83 0.19 84;
+    --chart-5: 0.77 0.19 70;
+    --sidebar: 0.15 0.04 218;
+    --sidebar-foreground: 0.96 0.008 85;
+    --sidebar-primary: 0.76 0.11 72;
+    --sidebar-primary-foreground: 0.12 0.038 220;
+    --sidebar-accent: 0.22 0.038 218;
+    --sidebar-accent-foreground: 0.96 0.008 85;
+    --sidebar-border: 0.3 0.04 215;
+    --sidebar-ring: 0.76 0.11 72;
+
+    /* Custom Lokono tokens */
+    --gold: 0.76 0.11 72;
+    --gold-bright: 0.79 0.13 70;
+    --ocean-deep: 0.12 0.038 220;
+    --ocean-mid: 0.18 0.045 220;
+    --ocean-surface: 0.22 0.048 218;
+    --teal-border: 0.3 0.04 215;
+    --text-body: 0.84 0.012 220;
+    --text-bright: 0.96 0.008 85;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Cinzel", serif;
+  }
+
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+
+  .text-gold-bright {
+    color: oklch(var(--gold-bright));
+  }
+
+  .bg-ocean-deep {
+    background-color: oklch(var(--ocean-deep));
+  }
+
+  .bg-ocean-mid {
+    background-color: oklch(var(--ocean-mid));
+  }
+
+  .bg-ocean-surface {
+    background-color: oklch(var(--ocean-surface));
+  }
+
+  .border-teal {
+    border-color: oklch(var(--teal-border));
+  }
+
+  .gradient-ocean {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.12 0.038 220),
+      oklch(0.18 0.045 220) 40%,
+      oklch(0.22 0.048 218)
+    );
+  }
+
+  .pattern-texture {
+    background-image: radial-gradient(
+        circle at 20% 50%,
+        oklch(0.76 0.11 72 / 0.03) 0%,
+        transparent 50%
+      ),
+      radial-gradient(
+        circle at 80% 20%,
+        oklch(0.6 0.12 185 / 0.04) 0%,
+        transparent 50%
+      ),
+      radial-gradient(
+        circle at 50% 80%,
+        oklch(0.76 0.11 72 / 0.02) 0%,
+        transparent 50%
+      );
+  }
+}
